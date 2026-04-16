@@ -1,0 +1,59 @@
+/* 🌌 Background */
+body {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+}
+
+/* 🖼 Image Card */
+.image-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* 📦 Details Card */
+.details-card {
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border-radius: 20px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* 💰 Price */
+.price-tag {
+  font-size: 28px;
+  font-weight: bold;
+  color: #00ffcc;
+}
+
+/* 📄 Info */
+.info-box p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+/* 🔘 Gradient Button */
+.btn-gradient {
+  background: linear-gradient(45deg, #ff9800, #ff5722);
+  border: none;
+  color: white;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn-gradient:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 87, 34, 0.5);
+}
+
+/* ❤️ Save Button */
+.btn-outline-light {
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.btn-outline-light:hover {
+  background-color: white;
+  color: black;
+}

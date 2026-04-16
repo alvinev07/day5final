@@ -1,0 +1,56 @@
+<div class="container mt-5">
+
+  <div class="row align-items-center g-4">
+
+    <!-- 🔹 Image Section -->
+    <div class="col-md-6">
+      <div class="image-card p-3">
+        <img [src]="cars.image" alt="Bike Image"
+          class="img-fluid rounded">
+      </div>
+    </div>
+
+    <!-- 🔹 Details Section -->
+    <div class="col-md-6">
+
+      <div class="details-card p-4">
+
+        <!-- Title -->
+        <h2 class="fw-bold mb-2">
+          {{ cars.brand }} {{ cars.model }}
+        </h2>
+
+        <!-- Rating -->
+        <div class="mb-3 text-warning fs-5">
+          ⭐ {{ cars.rating }} / 5
+        </div>
+
+        <!-- Price -->
+        <div class="mb-3">
+          <span class="price-tag">₹ {{ cars.price }}</span>
+        </div>
+
+        <!-- Info -->
+        <div class="info-box mb-3">
+          <p><strong>Year:</strong> {{ cars.year }}</p>
+          <p><strong>Bike ID:</strong> {{ cars.id }}</p>
+        </div>
+
+        <!-- Buttons -->
+        <div class="d-flex gap-3 mt-4">
+          <button class="btn btn-gradient btn-lg px-4">
+            📞 Contact Seller
+          </button>
+
+          <button class="btn btn-outline-light btn-lg px-4">
+            ❤️ Save
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
